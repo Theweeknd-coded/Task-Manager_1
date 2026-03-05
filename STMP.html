@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusFlow - Smart Task Manager</title>
+    <link rel="stylesheet" href="styleSTMP.css">
+</head>
+<body>
+
+<div class="app">
+    <header>
+        <h1>FocusFlow</h1>
+        <button id="themeToggle">🌙</button>
+    </header>
+
+    <div class="task-input">
+        <input type="text" id="taskInput" placeholder="What needs to be done?">
+        <button onclick="addTask()">Add</button>
+    </div>
+
+    <div class="task-info">
+        <span id="taskCount">0 Tasks</span>
+    </div>
+
+    <ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
